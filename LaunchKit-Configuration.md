@@ -2,7 +2,7 @@
 
 The pack structure is pretty basic
 
-```json
+```
 {
     "identity": {
         Who are you and where am i? Name version desc etc
