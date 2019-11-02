@@ -42,6 +42,7 @@ Profiles do several awesome things
         "cpu_threads >= 4"
     ]
 },
+```
 
 ### Activation Types
 
@@ -50,4 +51,3 @@ Profiles do several awesome things
 * used_system_memory (in MB)
 * cpu_threads (logical)
 * free_space (in MB)
-```
