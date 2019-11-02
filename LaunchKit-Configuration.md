@@ -1,3 +1,39 @@
+## Pack Structure
+
+The pack structure is pretty basic
+
+```json
+{
+    "identity": {
+        Who are you and where am i? Name version desc etc
+        ...
+    },
+    "game": {
+        What game version? Forge?
+        ...
+    },
+    "profiles": [
+        Configure profiles to activate based on host hardware and available resources
+        You can also tweak launch args from here too
+        ...
+    ],
+    "install": [
+        What to download, how to install it etc
+        ...
+    ],
+    "tweaks": [
+        Great for single line changes in configs that may or may not exist
+        ...
+    ]
+}
+```
+
+* [Identity](Identity)
+* [Game](Game)
+* [Profiles](Profiles)
+* [Install](Install)
+* [Tweaks](Tweaks)
+
 ## Copy Pasta
 
 This config demonstrates almost everything you can do with launchkit. For more specifics on how elements work check the sidebar of pages.
